@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserve a Table | RRUDRA RESTRO-CAFE Howrah</title>
+  <meta name="description" content="Reserve a table online at Rrudra Restro-Cafe (রুদ্র রেস্তোরাঁ-ক্যাফে), AJC Bose B. Garden, 64/7 Andul 1st Bye Ln, Howrah. Instant WhatsApp confirmation on 06295 692 660.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <div class="announcement-left">
+        <span class="live-pill">
+          <span class="live-dot" id="liveDot"></span>
+          <span id="liveStatusText">Closes 12 PM · Reopens 4 PM</span>
+        </span>
+        <span class="announcement-hide-xs">•</span>
+        <a href="tel:+916295692660" style="text-decoration: underline;">Booking Helpline: 06295 692 660</a>
+      </div>
+      <div class="announcement-right">
+        <button type="button" class="coupon-chip" id="copyCouponBtn">
+          <i class="ph ph-tag"></i> Code: <strong>RRUDRA10</strong> (10% Off)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-logo" aria-label="Rrudra Restro-Cafe Home">
+        <span class="logo-mark"><i class="ph-fill ph-sparkle"></i></span>
+        <span class="logo-text">
+          <span class="brand-name">RRUDRA RESTRO-CAFE</span>
+          <span class="brand-sub">রুদ্র রেস্তোরাঁ-ক্যাফে · HOWRAH</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="./index.html" class="nav-link">Home</a></li>
+          <li><a href="./menu.html" class="nav-link">Menu</a></li>
+          <li><a href="./about.html" class="nav-link">About</a></li>
+          <li><a href="./reservations.html" class="nav-link active">Reserve Table</a></li>
+          <li><a href="./contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle Dark or Light Mode">
+          <i class="ph ph-sun" id="themeIcon"></i>
+        </button>
+        <button type="button" class="cart-trigger" id="cartTrigger" aria-label="Open Cart">
+          <i class="ph ph-shopping-bag"></i>
+          <span class="cart-label">Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="./menu.html" class="btn btn-outline-gold btn-sm header-cta-desktop">Order Food</a>
+        <button type="button" class="mobile-toggle" id="mobileMenuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><i class="ph-fill ph-calendar-check"></i> Instant Table Booking</span>
+        <h1 class="section-heading">Reserve Your <span>Table</span></h1>
+        <p class="section-subtitle">
+          Skip the evening rush (6 PM – 9:30 PM)! Book your table in our botanical lounge and confirm directly via WhatsApp.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container reservation-layout">
+        <div class="form-card">
+          <h2 style="font-family:var(--font-heading); font-size:1.5rem; margin-bottom:6px;">Table Reservation Form</h2>
+          <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:20px;">Fill your details below to generate an instant booking pass &amp; send it to our host desk.</p>
+
+          <form id="reservationForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="resName">Full Name *</label>
+                <input type="text" id="resName" class="form-control" placeholder="e.g., Sohini Hazra" required>
+              </div>
+              <div class="form-group">
+                <label for="resPhone">Phone / WhatsApp *</label>
+                <input type="tel" id="resPhone" class="form-control" placeholder="10-digit mobile number" required>
+              </div>
+              <div class="form-group">
+                <label for="resDate">Date *</label>
+                <input type="date" id="resDate" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label for="resSlot">Preferred Time Slot *</label>
+                <select id="resSlot" class="form-control" required>
+                  <option value="10:30 AM – 12:00 PM (Morning)">10:30 AM – 12:00 PM (Morning)</option>
+                  <option value="4:00 PM – 6:00 PM (Evening Snacks)">4:00 PM – 6:00 PM (Evening)</option>
+                  <option value="6:30 PM – 8:30 PM (Peak Dinner)" selected>6:30 PM – 8:30 PM (Peak Dinner)</option>
+                  <option value="8:30 PM – 10:45 PM (Late Dinner)">8:30 PM – 10:45 PM (Late Dinner)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="resGuests">Party Size</label>
+                <select id="resGuests" class="form-control">
+                  <option value="2 Guests">2 Guests</option>
+                  <option value="4 Guests" selected>4 Guests</option>
+                  <option value="6 Guests">6 Guests</option>
+                  <option value="8+ Group Celebration">8+ Group Celebration</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="resZone">Seating Area</label>
+                <select id="resZone" class="form-control">
+                  <option value="Lush Botanical Lounge">Lush Botanical Lounge</option>
+                  <option value="Cozy Couple / Corner Table">Cozy Couple / Corner Table</option>
+                  <option value="Big-Screen Group Table">Big-Screen Group Table</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label for="resNotes">Occasion or Dish Pre-Order Note (Optional)</label>
+                <textarea id="resNotes" class="form-control" placeholder="e.g., Birthday cake table, keep Drums of Heaven ready!"></textarea>
+              </div>
+              <div class="form-group full">
+                <button type="submit" class="btn btn-primary btn-lg form-submit-btn">
+                  <i class="ph ph-check-circle"></i> Generate Booking Pass
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <div class="ticket-box" id="reservationTicket" aria-live="polite">
+            <h3 style="font-family:var(--font-heading); color:var(--accent-emerald);">Reservation Pass Ready!</h3>
+            <p id="ticketDetails" style="font-size:0.92rem; line-height:1.6;"></p>
+            <a href="https://wa.me/916295692660" target="_blank" rel="noopener" id="ticketWhatsappLink" class="btn btn-whatsapp btn-lg">
+              <i class="ph-fill ph-whatsapp-logo"></i> Confirm Instantly on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:20px;">
+          <div class="hero-image-card">
+            <img src="./assets/images/cafe-interior.jpg" alt="Seating inside Rrudra Restro-Cafe Howrah">
+          </div>
+
+          <div class="info-card">
+            <h3 style="font-family:var(--font-heading); font-size:1.3rem; margin-bottom:14px;">Dining Hours &amp; Location</h3>
+            <div class="info-list">
+              <div class="info-row">
+                <i class="ph ph-clock"></i>
+                <div>
+                  <strong>Session Timings</strong>
+                  <p style="font-size:0.9rem; color:var(--text-secondary);">Morning until 12:00 PM · Reopens at 4:00 PM – 11:00 PM</p>
+                </div>
+              </div>
+              <div class="info-row">
+                <i class="ph ph-map-pin"></i>
+                <div>
+                  <strong>Address</strong>
+                  <p style="font-size:0.9rem; color:var(--text-secondary);">AJC BOSE B. GARDEN, 64/7, Andul 1st Bye Ln, Howrah, West Bengal 711109 (Plus Code: H78W+2R)</p>
+                </div>
+              </div>
+              <div class="info-row">
+                <i class="ph ph-phone-call"></i>
+                <div>
+                  <strong>Direct Desk</strong>
+                  <p style="font-size:0.9rem;"><a href="tel:+916295692660" style="color:var(--accent-gold); font-weight:700;">06295 692 660</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 RRUDRA RESTRO-CAFE (রুদ্র রেস্তোরাঁ-ক্যাফে). AJC Bose B. Garden, Howrah 711109.</span>
+        <span>Phone: <a href="tel:+916295692660" style="color:var(--accent-gold);">06295 692 660</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true" aria-label="Mobile Navigation Menu">
+    <div class="drawer-header">
+      <div class="brand-logo">
+        <span class="logo-mark"><i class="ph-fill ph-sparkle"></i></span>
+        <span class="logo-text">
+          <span class="brand-name">RRUDRA</span>
+          <span class="brand-sub">রুদ্র রেস্তোরাঁ-ক্যাফে</span>
+        </span>
+      </div>
+      <button type="button" class="close-btn" id="mobileCloseBtn" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="./index.html" class="mobile-nav-link"><i class="ph ph-house"></i> Home</a></li>
+      <li><a href="./menu.html" class="mobile-nav-link"><i class="ph ph-fork-knife"></i> Full Menu (83+ Dishes)</a></li>
+      <li><a href="./about.html" class="mobile-nav-link"><i class="ph ph-info"></i> About &amp; Reviews</a></li>
+      <li><a href="./reservations.html" class="mobile-nav-link active"><i class="ph ph-calendar-check"></i> Reserve a Table</a></li>
+      <li><a href="./contact.html" class="mobile-nav-link"><i class="ph ph-map-pin"></i> Directions &amp; Contact</a></li>
+    </ul>
+    <div class="mobile-drawer-actions">
+      <a href="https://wa.me/916295692660" target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="ph-fill ph-whatsapp-logo"></i> WhatsApp Order</a>
+      <a href="https://www.zomato.com/kolkata/restaurants?q=Rrudra+Restro+Cafe+Howrah" target="_blank" rel="noopener" class="btn btn-zomato">Order on Zomato</a>
+      <a href="https://www.swiggy.com/search?query=Rrudra+Restro+Cafe+Howrah" target="_blank" rel="noopener" class="btn btn-swiggy">Order on Swiggy</a>
+    </div>
+  </aside>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping Cart">
+    <div class="cart-header">
+      <h2>Your Order Bag</h2>
+      <button type="button" class="close-btn" id="cartCloseBtn" aria-label="Close Cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItemsContainer"></div>
+    <div class="cart-footer">
+      <div class="cart-mode-row">
+        <button type="button" class="mode-btn active" data-mode="No-contact Delivery">Delivery</button>
+        <button type="button" class="mode-btn" data-mode="Takeaway">Takeaway</button>
+        <button type="button" class="mode-btn" data-mode="Dine-in">Dine-in</button>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <input type="text" id="promoInput" class="form-control" placeholder="Promo code: RRUDRA10" style="min-height:42px; font-size:0.86rem;">
+        <button type="button" id="applyPromoBtn" class="btn btn-secondary btn-sm">Apply</button>
+      </div>
+      <input type="text" id="cartCustomerNote" class="form-control" placeholder="Your Name, Phone &amp; Howrah Address" style="min-height:42px; font-size:0.86rem;">
+      <div>
+        <div class="cart-summary-row"><span>Subtotal</span><span id="cartSubtotal">₹0</span></div>
+        <div class="cart-summary-row"><span>Discount (RRUDRA10)</span><span id="cartDiscount" style="color:var(--accent-emerald);">₹0</span></div>
+        <div class="cart-summary-total"><span>Total</span><span id="cartTotal">₹0</span></div>
+      </div>
+      <button type="button" id="whatsappCheckoutBtn" class="btn btn-whatsapp checkout-btn">
+        <i class="ph-fill ph-whatsapp-logo"></i> Order on WhatsApp Now
+      </button>
+    </div>
+  </aside>
+
+  <button type="button" class="mobile-cart-bar" id="mobileCartBar" aria-label="View Cart and WhatsApp Checkout">
+    <span style="display:flex; align-items:center; gap:8px; font-weight:700;">
+      <i class="ph-fill ph-shopping-bag" style="font-size:1.2rem;"></i>
+      <span id="mobileCartSummary">0 items · ₹0</span>
+    </span>
+    <span style="font-weight:700; font-size:0.9rem;">WhatsApp Checkout →</span>
+  </button>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RRUDRA RESTRO-CAFE | রুদ্র রেস্তোরাঁ-ক্যাফে · Howrah</title>
+  <meta name="description" content="Discover Rrudra Restro-Cafe (রুদ্র রেস্তোরাঁ-ক্যাফে) at AJC Bose B. Garden, 64/7 Andul 1st Bye Ln, Howrah. 4.7★ rated cafe serving Indian, Tandoori & Indo-Chinese dishes, Drums of Heaven, Butterfly Shrimps. Order on WhatsApp, Zomato, Swiggy or reserve a table.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <div class="announcement-left">
+        <span class="live-pill">
+          <span class="live-dot" id="liveDot"></span>
+          <span id="liveStatusText">Closes 12 PM · Reopens 4 PM</span>
+        </span>
+        <span class="announcement-hide-xs">•</span>
+        <span class="announcement-hide-xs">Dine-in · Takeaway · No-contact delivery</span>
+        <span class="announcement-hide-xs">•</span>
+        <a href="tel:+916295692660" style="text-decoration: underline;">06295 692 660</a>
+      </div>
+      <div class="announcement-right">
+        <button type="button" class="coupon-chip" id="copyCouponBtn" title="Apply 10% OFF promo code">
+          <i class="ph ph-tag"></i> Code: <strong>RRUDRA10</strong> (10% Off)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-logo" aria-label="Rrudra Restro-Cafe Home">
+        <span class="logo-mark"><i class="ph-fill ph-sparkle"></i></span>
+        <span class="logo-text">
+          <span class="brand-name">RRUDRA RESTRO-CAFE</span>
+          <span class="brand-sub">রুদ্র রেস্তোরাঁ-ক্যাফে · HOWRAH</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="./index.html" class="nav-link active">Home</a></li>
+          <li><a href="./menu.html" class="nav-link">Menu</a></li>
+          <li><a href="./about.html" class="nav-link">About</a></li>
+          <li><a href="./reservations.html" class="nav-link">Reserve Table</a></li>
+          <li><a href="./contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle Dark or Light Mode" title="Switch Theme">
+          <i class="ph ph-sun" id="themeIcon"></i>
+        </button>
+
+        <button type="button" class="cart-trigger" id="cartTrigger" aria-label="Open Cart">
+          <i class="ph ph-shopping-bag"></i>
+          <span class="cart-label">Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <a href="./reservations.html" class="btn btn-primary btn-sm header-cta-desktop">Reserve Table</a>
+
+        <button type="button" class="mobile-toggle" id="mobileMenuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-rating-badge">
+            <i class="ph-fill ph-star" style="color: #fbbf24;"></i>
+            <span>4.7 ★ (31 Google Reviews)</span>
+            <span>·</span>
+            <span>₹200–400 per person</span>
+          </div>
+
+          <h1 class="hero-title">RRUDRA RESTRO-CAFE</h1>
+          <p class="hero-bengali">রুদ্র রেস্তোরাঁ-ক্যাফে · Experience the Golden Vibes</p>
+          <p class="hero-description">
+            Discover Rrudra Resto Cafe in Howrah! Enjoy delicious Indian, Tandoori and Indo-Chinese dishes,
+            refreshing beverages and a vibrant, cosy ambience. The perfect spot to dine, sip and unwind with friends and family.
+          </p>
+
+          <div class="hero-meta-pills">
+            <span class="meta-pill"><i class="ph ph-map-pin"></i> AJC Bose B. Garden, 64/7 Andul 1st Bye Ln, Howrah</span>
+            <span class="meta-pill"><i class="ph ph-clock"></i> Closes 12 PM · Reopens 4 PM</span>
+            <span class="meta-pill"><i class="ph ph-check-circle"></i> Dine-in · Takeaway · No-contact delivery</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="./menu.html" class="btn btn-primary btn-lg">
+              <i class="ph ph-fork-knife"></i> Order Full Menu (83+ Dishes)
+            </a>
+            <a href="./reservations.html" class="btn btn-outline-gold btn-lg">
+              <i class="ph ph-calendar-check"></i> Reserve a Table
+            </a>
+          </div>
+
+          <div class="hero-delivery-strip">
+            <span class="delivery-label">Order Online via:</span>
+            <a href="https://www.zomato.com/kolkata/restaurants?q=Rrudra+Restro+Cafe+Howrah" target="_blank" rel="noopener" class="btn btn-zomato btn-sm">
+              <i class="ph ph-motorcycle"></i> Zomato
+            </a>
+            <a href="https://www.swiggy.com/search?query=Rrudra+Restro+Cafe+Howrah" target="_blank" rel="noopener" class="btn btn-swiggy btn-sm">
+              <i class="ph ph-bag"></i> Swiggy
+            </a>
+            <a href="https://www.google.com/searchviewer/42?cvd=CLw_EicKJeICIjIgEhkiF9LX29IPEQoNL2cvMTF6Y2h4cHducxgBOgMI8A0%3D&hl=en-IN&gl=in&fo_m=MfohQo559jFvMUOzJVpjPL1YMfZ3bInYwBDuMfaXTPp5KXh-&utm_source=tactile&gei=zt0ga_j-GbKmseMPo8S2oAk&ei=zt0ga_j-GbKmseMPo8S2oAk&fo_s=OA&opi=79508299&orderType=1&ebb=1&cs=0&foub=mcpp" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+              <i class="ph ph-google-logo"></i> Google Order
+            </a>
+            <a href="https://drive.google.com/file/d/1x_hiHaW6thb7rlnsT2844RpX3-l5n5hj/view?usp=drivesdk" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+              <i class="ph ph-file-pdf"></i> Menu PDF
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img src="./assets/images/cafe-interior.jpg" alt="Inside Rrudra Restro-Cafe Howrah with lush botanical ceiling and glowing ambience">
+            <div class="hero-photo-caption">
+              <div>
+                <strong style="display:block; font-size:0.95rem;">Lush Botanical &amp; Golden Lounge</strong>
+                <span style="font-size:0.8rem; color:var(--text-muted);">Plus Code: H78W+2R Howrah, West Bengal</span>
+              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=Rrudra+Restro+Cafe+AJC+Bose+B+Garden+64%2F7+Andul+1st+Bye+Ln+Howrah+711109" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="ph ph-navigation-arrow"></i> Directions
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-mini-stats">
+            <div class="mini-stat">
+              <strong>4.7 ★</strong>
+              <span>31 Google Reviews</span>
+            </div>
+            <div class="mini-stat">
+              <strong>₹200–400</strong>
+              <span>Per Person</span>
+            </div>
+            <div class="mini-stat">
+              <strong>83+ Dishes</strong>
+              <span>Indo-Chinese &amp; Tandoor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Specialties -->
+    <section class="section-pad section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow"><i class="ph-fill ph-fire"></i> Most Ordered Specialties</span>
+            <h2 class="section-heading">Signature <span>House Favourites</span></h2>
+            <p class="section-subtitle">
+              Including our Google-reviewed "Drums of Heaven" &amp; "Butterfly Shrimps" — add straight to your WhatsApp cart or order via Zomato &amp; Swiggy.
+            </p>
+          </div>
+          <a href="./menu.html" class="btn btn-outline-gold">View Full 83-Dish Menu <i class="ph ph-arrow-right"></i></a>
+        </div>
+
+        <div class="featured-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- Order Platforms & Reserve Table Hub -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow"><i class="ph-fill ph-shopping-bag"></i> Order Your Way</span>
+          <h2 class="section-heading">Seamless <span>Delivery, Pickup &amp; Dining</span></h2>
+          <p class="section-subtitle">
+            Enjoy 10% OFF direct WhatsApp orders with code <strong>RRUDRA10</strong>, order from Zomato or Swiggy, or book your cosy corner table in seconds.
+          </p>
+        </div>
+
+        <div class="platforms-grid">
+          <div class="platform-card">
+            <div class="platform-icon whatsapp"><i class="ph-fill ph-whatsapp-logo"></i></div>
+            <h3>Direct WhatsApp Order</h3>
+            <p>Zero middleman markups! Build your cart on this website and send your order directly to +91 62956 92660.</p>
+            <button type="button" class="btn btn-whatsapp" onclick="toggleCartDrawer(true)">
+              <i class="ph ph-whatsapp-logo"></i> Open Cart &amp; Checkout
+            </button>
+          </div>
+
+          <div class="platform-card">
+            <div class="platform-icon zomato"><i class="ph-fill ph-motorcycle"></i></div>
+            <h3>Order on Zomato</h3>
+            <p>Track doorstep delivery across Howrah &amp; Shibpur with Zomato live rider tracking.</p>
+            <a href="https://www.zomato.com/kolkata/restaurants?q=Rrudra+Restro+Cafe+Howrah" target="_blank" rel="noopener" class="btn btn-zomato">
+              Order via Zomato <i class="ph ph-arrow-up-right"></i>
+            </a>
+          </div>
+
+          <div class="platform-card">
+            <div class="platform-icon swiggy"><i class="ph-fill ph-bag"></i></div>
+            <h3>Order on Swiggy</h3>
+            <p>No-contact delivery right to your doorstep in AJC Bose B. Garden &amp; Andul Road.</p>
+            <a href="https://www.swiggy.com/search?query=Rrudra+Restro+Cafe+Howrah" target="_blank" rel="noopener" class="btn btn-swiggy">
+              Order via Swiggy <i class="ph ph-arrow-up-right"></i>
+            </a>
+          </div>
+
+          <div class="platform-card">
+            <div class="platform-icon google"><i class="ph-fill ph-calendar-check"></i></div>
+            <h3>Reserve a Table</h3>
+            <p>Planning an evening hangout, birthday or family dinner? Lock in your table instantly.</p>
+            <a href="./reservations.html" class="btn btn-primary">
+              Book Table Now <i class="ph ph-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Dish Showcase (Uploaded Photos) -->
+    <section class="section-pad section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow"><i class="ph-fill ph-camera"></i> Fresh From Our Kitchen</span>
+            <h2 class="section-heading">Real Dishes &amp; <span>Golden Vibes</span></h2>
+            <p class="section-subtitle">Explore every sizzling platter, crispy prawn, wok-tossed noodle bowl &amp; spring roll served at Rrudra Restro-Cafe.</p>
+          </div>
+          <a href="./menu.html" class="btn btn-primary">Explore All Photos &amp; Prices</a>
+        </div>
+
+        <div class="gallery-grid">
+          <a href="./menu.html?cat=crispy-rolls" class="gallery-item">
+            <img src="./assets/images/drums-of-heaven.jpg" alt="Drums of Heaven" loading="lazy">
+            <span class="gallery-caption">Drums of Heaven · ₹299</span>
+          </a>
+          <a href="./menu.html?cat=seafood-dry" class="gallery-item">
+            <img src="./assets/images/butterfly-shrimps.jpg" alt="Butterfly Shrimps" loading="lazy">
+            <span class="gallery-caption">Butterfly Shrimps · ₹349</span>
+          </a>
+          <a href="./menu.html?cat=seafood-dry" class="gallery-item">
+            <img src="./assets/images/hot-garlic-prawns.jpg" alt="Hot Garlic Prawns Dry" loading="lazy">
+            <span class="gallery-caption">Hot Garlic Prawns · ₹349</span>
+          </a>
+          <a href="./menu.html?cat=seafood-dry" class="gallery-item">
+            <img src="./assets/images/prawns-torpedo.jpg" alt="Prawns Torpedo Dry" loading="lazy">
+            <span class="gallery-caption">Prawns Torpedo · ₹249</span>
+          </a>
+          <a href="./menu.html?cat=crispy-rolls" class="gallery-item">
+            <img src="./assets/images/braided-fish-fritters.jpg" alt="Braided Fish Fritters" loading="lazy">
+            <span class="gallery-caption">Braided Fish Fritters · ₹349</span>
+          </a>
+          <a href="./menu.html?cat=crispy-rolls" class="gallery-item">
+            <img src="./assets/images/paneer-spring-roll.jpg" alt="Paneer Spring Roll" loading="lazy">
+            <span class="gallery-caption">Paneer Spring Roll · ₹199</span>
+          </a>
+          <a href="./menu.html?cat=noodles" class="gallery-item">
+            <img src="./assets/images/schezwan-hakka-noodles.jpg" alt="Schezwan Hakka Noodles" loading="lazy">
+            <span class="gallery-caption">Schezwan Noodles · ₹210–299</span>
+          </a>
+          <a href="./menu.html?cat=fried-rice" class="gallery-item">
+            <img src="./assets/images/schezwan-veg-fried-rice.jpg" alt="Veg Schezwan Fried Rice" loading="lazy">
+            <span class="gallery-caption">Schezwan Fried Rice · ₹299–349</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews & Popular Times -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow"><i class="ph-fill ph-star"></i> 4.7 ★ Rated · 31 Reviews</span>
+            <h2 class="section-heading">What Howrah <span>Loves About Us</span></h2>
+            <p class="section-subtitle">
+              "Diners like this cafe's tasty food, with many highlighting the <strong>Drums of Heaven</strong> specialty.
+              They also mention the excellent food quality and quantity, welcoming staff, and comfortable atmosphere."
+            </p>
+          </div>
+          <a href="./reservations.html" class="btn btn-outline-gold">Reserve Your Evening Table</a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">
+              "Loved my experience here. The vibe was really nice, the food was tasty and the staff were super welcoming.
+              Everything felt comfortable and well managed. Definitely a place I’d recommend to anyone looking for a nice cafe to chill and hangout."
+            </p>
+            <div class="review-author">
+              <strong>Sohini Hazra</strong>
+              <span>Google Review · 2 months ago</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">
+              "Food quality and quantity is excellent and also cafe atmosphere is also very good."
+            </p>
+            <div class="review-author">
+              <strong>Piyali Chatterjee</strong>
+              <span>Google Review · 2 months ago</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★ Guest Feedback &amp; Care</div>
+            <p class="review-quote">
+              Guests consistently praise our welcoming service and clean, stylish main entrance ("the cafe's service is really good and the main entrance looks great" — Mosibul Sk). We continuously work with our surrounding lane to keep your arrival welcoming.
+            </p>
+            <div class="review-author">
+              <strong>Rrudra Hospitality</strong>
+              <span>Howrah · 4.7 ★ Average</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="popular-times-card">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+            <div>
+              <h3 style="font-family:var(--font-heading); font-size:1.18rem;">Popular Times · Tuesdays &amp; Evenings</h3>
+              <p style="font-size:0.88rem; color:var(--text-muted);">Peak golden-vibe hangout hours are between <strong>6:00 PM – 9:30 PM</strong>. Reserve ahead for groups!</p>
+            </div>
+            <a href="./reservations.html" class="btn btn-primary btn-sm">Reserve for Tonight</a>
+          </div>
+
+          <div class="popular-bars" aria-label="Popular times chart">
+            <div class="pop-bar-col"><div class="pop-bar" style="height:12%;"></div><span>12a</span></div>
+            <div class="pop-bar-col"><div class="pop-bar" style="height:8%;"></div><span>3a</span></div>
+            <div class="pop-bar-col"><div class="pop-bar" style="height:10%;"></div><span>6a</span></div>
+            <div class="pop-bar-col"><div class="pop-bar" style="height:28%;"></div><span>9a</span></div>
+            <div class="pop-bar-col"><div class="pop-bar" style="height:45%;"></div><span>12p</span></div>
+            <div class="pop-bar-col"><div class="pop-bar" style="height:35%;"></div><span>3p</span></div>
+            <div class="pop-bar-col"><div class="pop-bar" style="height:88%;"></div><span>6p</span></div>
+            <div class="pop-bar-col"><div class="pop-bar" style="height:95%;"></div><span>9p</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo" style="margin-bottom: 12px;">
+            <span class="logo-mark"><i class="ph-fill ph-sparkle"></i></span>
+            <span class="logo-text">
+              <span class="brand-name">RRUDRA RESTRO-CAFE</span>
+              <span class="brand-sub">রুদ্র রেস্তোরাঁ-ক্যাফে</span>
+            </span>
+          </div>
+          <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 12px;">
+            Indian, Tandoori &amp; Indo-Chinese kitchen with vibrant botanical ambience in Howrah. Dine-in, Takeaway &amp; No-contact delivery.
+          </p>
+          <p style="font-size: 0.85rem; color: var(--accent-gold); font-weight: 600;">4.7 ★ (31 reviews) · ₹200–400 per person</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./menu.html">Full Menu &amp; Cart</a></li>
+            <li><a href="./about.html">About &amp; Ambience</a></li>
+            <li><a href="./reservations.html">Reserve a Table</a></li>
+            <li><a href="./contact.html">Contact &amp; Directions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Order Online</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/916295692660" target="_blank" rel="noopener">WhatsApp Direct Order</a></li>
+            <li><a href="https://www.zomato.com/kolkata/restaurants?q=Rrudra+Restro+Cafe+Howrah" target="_blank" rel="noopener">Order on Zomato</a></li>
+            <li><a href="https://www.swiggy.com/search?query=Rrudra+Restro+Cafe+Howrah" target="_blank" rel="noopener">Order on Swiggy</a></li>
+            <li><a href="https://drive.google.com/file/d/1x_hiHaW6thb7rlnsT2844RpX3-l5n5hj/view?usp=drivesdk" target="_blank" rel="noopener">Download Menu PDF</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Visit Us</h4>
+          <ul class="footer-links">
+            <li>AJC BOSE B. GARDEN, 64/7, Andul 1st Bye Ln, Howrah, West Bengal 711109</li>
+            <li>Plus Code: H78W+2R Howrah</li>
+            <li><a href="tel:+916295692660">Phone: 06295 692 660</a></li>
+            <li>Hours: Closes 12 PM · Reopens 4 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 RRUDRA RESTRO-CAFE (রুদ্র রেস্তোরাঁ-ক্যাফে). All rights reserved.</span>
+        <span>AJC Bose B. Garden, Howrah 711109</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Hamburger Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true" aria-label="Mobile Navigation Menu">
+    <div class="drawer-header">
+      <div class="brand-logo">
+        <span class="logo-mark"><i class="ph-fill ph-sparkle"></i></span>
+        <span class="logo-text">
+          <span class="brand-name">RRUDRA</span>
+          <span class="brand-sub">রুদ্র রেস্তোরাঁ-ক্যাফে</span>
+        </span>
+      </div>
+      <button type="button" class="close-btn" id="mobileCloseBtn" aria-label="Close navigation menu">&times;</button>
+    </div>
+
+    <ul class="mobile-nav-list">
+      <li><a href="./index.html" class="mobile-nav-link active"><i class="ph ph-house"></i> Home</a></li>
+      <li><a href="./menu.html" class="mobile-nav-link"><i class="ph ph-fork-knife"></i> Full Menu (83+ Dishes)</a></li>
+      <li><a href="./about.html" class="mobile-nav-link"><i class="ph ph-info"></i> About &amp; Reviews</a></li>
+      <li><a href="./reservations.html" class="mobile-nav-link"><i class="ph ph-calendar-check"></i> Reserve a Table</a></li>
+      <li><a href="./contact.html" class="mobile-nav-link"><i class="ph ph-map-pin"></i> Directions &amp; Contact</a></li>
+    </ul>
+
+    <div class="mobile-drawer-actions">
+      <a href="https://wa.me/916295692660" target="_blank" rel="noopener" class="btn btn-whatsapp">
+        <i class="ph-fill ph-whatsapp-logo"></i> WhatsApp Order (06295 692 660)
+      </a>
+      <a href="https://www.zomato.com/kolkata/restaurants?q=Rrudra+Restro+Cafe+Howrah" target="_blank" rel="noopener" class="btn btn-zomato">
+        Order on Zomato
+      </a>
+      <a href="https://www.swiggy.com/search?query=Rrudra+Restro+Cafe+Howrah" target="_blank" rel="noopener" class="btn btn-swiggy">
+        Order on Swiggy
+      </a>
+    </div>
+  </aside>
+
+  <!-- Slide-Over Cart Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping Cart">
+    <div class="cart-header">
+      <h2>Your Order Bag</h2>
+      <button type="button" class="close-btn" id="cartCloseBtn" aria-label="Close Cart">&times;</button>
+    </div>
+
+    <div class="cart-items" id="cartItemsContainer"></div>
+
+    <div class="cart-footer">
+      <div class="cart-mode-row" role="group" aria-label="Order Mode">
+        <button type="button" class="mode-btn active" data-mode="No-contact Delivery">Delivery</button>
+        <button type="button" class="mode-btn" data-mode="Takeaway">Takeaway</button>
+        <button type="button" class="mode-btn" data-mode="Dine-in">Dine-in</button>
+      </div>
+
+      <div style="display:flex; gap:8px;">
+        <input type="text" id="promoInput" class="form-control" placeholder="Promo code: RRUDRA10" style="min-height:42px; font-size:0.86rem;">
+        <button type="button" id="applyPromoBtn" class="btn btn-secondary btn-sm" style="white-space:nowrap;">Apply</button>
+      </div>
+
+      <input type="text" id="cartCustomerNote" class="form-control" placeholder="Your Name, Phone &amp; Howrah Address / Table Note" style="min-height:42px; font-size:0.86rem;">
+
+      <div>
+        <div class="cart-summary-row">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">₹0</span>
+        </div>
+        <div class="cart-summary-row">
+          <span>Discount (RRUDRA10)</span>
+          <span id="cartDiscount" style="color:var(--accent-emerald);">₹0</span>
+        </div>
+        <div class="cart-summary-total">
+          <span>Total</span>
+          <span id="cartTotal">₹0</span>
+        </div>
+      </div>
+
+      <button type="button" id="whatsappCheckoutBtn" class="btn btn-whatsapp checkout-btn">
+        <i class="ph-fill ph-whatsapp-logo"></i> Order on WhatsApp Now
+      </button>
+
+      <div class="dish-partner-links">
+        <a href="https://www.zomato.com/kolkata/restaurants?q=Rrudra+Restro+Cafe+Howrah" target="_blank" rel="noopener" class="partner-mini-btn zomato">Or Zomato</a>
+        <a href="https://www.swiggy.com/search?query=Rrudra+Restro+Cafe+Howrah" target="_blank" rel="noopener" class="partner-mini-btn swiggy">Or Swiggy</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Sticky Mobile Bottom Cart Bar -->
+  <button type="button" class="mobile-cart-bar" id="mobileCartBar" aria-label="View Cart and WhatsApp Checkout">
+    <span style="display:flex; align-items:center; gap:8px; font-weight:700;">
+      <i class="ph-fill ph-shopping-bag" style="font-size:1.2rem;"></i>
+      <span id="mobileCartSummary">0 items · ₹0</span>
+    </span>
+    <span style="font-weight:700; font-size:0.9rem; display:inline-flex; align-items:center; gap:4px;">
+      WhatsApp Checkout <i class="ph ph-arrow-right"></i>
+    </span>
+  </button>
+
+  <script src="./app.js"></script>
+</body>
+</html>
